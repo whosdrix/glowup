@@ -26,7 +26,7 @@
     "cards": "tsx scripts/cards.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@types/node": "^22.20.7",
     "axe-core": "^4.14.1",
     "playwright-core": "^1.65.1",
